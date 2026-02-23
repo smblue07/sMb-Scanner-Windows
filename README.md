@@ -39,3 +39,18 @@
 ۵. لینک‌های ضدگلوله‌ی تولید شده را از فایل `diamond_configs.txt` کپی کرده و در v2rayN پیست کنید!
 
 *(نکته: فایل اجرایی `xray.exe` برای کارکرد اسکنر الزامی است که در فایل زیپِ بخش Releases قرار داده شده است).*
+
+---
+
+## 💖 Support & Donate / حمایت مالی
+
+If this tool helped you bypass internet restrictions and saved your time, you can support its future development by buying me a coffee! ☕
+
+اگر این پروژه برای شما مفید بود و باعث شد به اینترنت آزاد دسترسی پیدا کنید، می‌توانید با حمایت مالی خود به من برای توسعه و آپدیت‌های بعدی این ابزار انگیزه بدهید! ☕
+
+
+**🪙 Crypto Wallets (TRC20 Network):**
+* **USDT (Tether):** `TU2J1k4mCMtLQdjHcfgP49bTzxjyUQJYM9`
+* **TRX (Tron):** `TU2J1k4mCMtLQdjHcfgP49bTzxjyUQJYM9`
+
+---
